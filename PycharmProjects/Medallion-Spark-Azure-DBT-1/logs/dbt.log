@@ -1,0 +1,261 @@
+==================== 2026-02-20T18:16:17.083898Z | 019c7c44-4db8-7002-a9d1-e18a114be38e ====================
+18:16:17.084259 [info ]: Installing dbt project and profile setup
+18:16:17.088204 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+18:16:17.088423 [info ]: Success Project created successfully!
+18:16:17.088466 [info ]: Info Project name: jaffle_shop
+18:16:17.088490 [info ]: Info Project directory: jaffle_shop
+18:16:17.088513 [info ]: Info Setting up your profile...
+18:16:17.089480 [info ]: Loading ~/.dbt/profiles.yml
+18:16:17.092508 [info ]: Profile 'jaffle_shop' already exists. You can choose how to proceed.
+18:17:02.015098 [info ]: Info Editing existing profile...
+18:19:41.603277 [info ]: Editing existing profile - skipping cloud config fetch
+18:19:41.603435 [info ]: Adapter type changed from 'snowflake' to 'databricks' - starting with fresh configuration
+18:21:30.864927 [error]: dbt1001: Profile setup cancelled
+18:21:31.528458 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error [5m 14s]
+==================== 2026-02-20T18:21:37.782344Z | 019c7c49-3275-78d1-a268-64aa7a758741 ====================
+18:21:37.782384 [info ]: Installing dbt project and profile setup
+18:21:37.782446 [info ]: Warning Directory 'jaffle_shop' already exists, using 'jaffle_shop_1' instead
+18:21:37.785298 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
+18:21:37.785324 [info ]: Success Project created successfully!
+18:21:37.785336 [info ]: Info Project name: jaffle_shop_1
+18:21:37.785345 [info ]: Info Project directory: jaffle_shop_1
+18:21:37.785357 [info ]: Info Setting up your profile...
+18:21:37.785495 [info ]: Loading ~/.dbt/profiles.yml
+18:21:37.785668 [info ]: Info Creating new profile...
+18:23:01.096725 [info ]: No dbt_cloud.yml found - proceeding without cloud pre-population
+18:23:10.135690 [info ]: Success Profile written to /Users/vallurabhignan/.dbt/profiles.yml
+18:23:10.135813 [info ]: Validating profile inputs, adapters, and connection
+
+18:23:10.135879 [info ]: dbt-fusion 2.0.0-preview.96
+18:23:10.136177 [info ]: Started loading project
+18:23:10.139806 [info ]: Loading ~/.dbt/profiles.yml
+18:23:10.141475 [info ]: Finished loading project [  0.01s]
+18:23:10.141744 [info ]: Started debugging
+18:23:10.141873 [info ]: Debugging profile: dev
+18:23:10.141912 [info ]: Debugging dbt version: 2.0.0-preview.96
+18:23:10.141924 [info ]: Debugging platform: macos aarch64 (unix)
+18:23:10.141973 [info ]: Debugging adapter type: snowflake (remote)
+18:23:10.163725 [info ]: Debugging dependencies:
+  git: OK
+18:23:10.164130 [info ]: Debugging connection:
+  "account": "l",
+  "user": "x\\x\\",
+  "database": "x",
+  "warehouse": "x",
+  "schema": "x",
+  "role": "x"
+18:23:11.949456 [info ]: Finished debugging [  1.81s]
+18:23:11.949739 [error]: dbt1011: [Snowflake] 261004 (08004): failed to auth for unknown reason. HTTP: 404, URL: https://l.snowflakecomputing.com:443/session/v1/login-request?databaseName=x&requestId=ea7a529a-ed36-4465-7b91-5d674bd29158&request_guid=dc2f3779-b16d-47af-68b6-80aae925ff43&roleName=x&schemaName=x&warehouse=x
+18:23:13.046584 [info ]: New version available 2.0.0-preview.120 (run `dbt system update`)
+18:23:13.288334 [info ]: 
+==================== Execution Summary =====================
+Finished 'init' with 1 error for target 'dev' [1m 36s]
+[0m23:56:39.189324 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a130640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b1cd2e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b1cdbe0>]}
+
+
+============================== 23:56:39.191575 | a860a457-350a-4023-be17-ae6fe17bbc59 ==============================
+[0m23:56:39.191575 [info ] [MainThread]: Running with dbt=1.10.19
+[0m23:56:39.191843 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt init', 'fail_fast': 'False', 'static_parser': 'True', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'version_check': 'True', 'use_colors': 'True', 'profiles_dir': '/Users/vallurabhignan/.dbt', 'cache_selected_only': 'False', 'quiet': 'False', 'log_cache_events': 'False', 'target_path': 'None', 'no_print': 'None', 'partial_parse': 'True', 'printer_width': '80', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_path': 'logs', 'write_json': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'debug': 'False', 'empty': 'None'}
+[0m23:57:14.608794 [debug] [MainThread]: Starter project path: /Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/.venv/lib/python3.9/site-packages/dbt/include/starter_project
+[0m23:57:14.617791 [info ] [MainThread]: 
+Your new dbt project "medallion_dbt_spark" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:57:14.618531 [info ] [MainThread]: Setting up your profile.
+[0m23:57:19.245947 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m23:57:19.246195 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m23:57:19.246339 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m00:01:34.819410 [info ] [MainThread]: Profile medallion_dbt_spark written to /Users/vallurabhignan/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m00:01:34.826258 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 295.67294, "process_in_blocks": "0", "process_kernel_time": 0.319493, "process_mem_max_rss": "208175104", "process_out_blocks": "0", "process_user_time": 1.630419}
+[0m00:01:34.827080 [debug] [MainThread]: Command `dbt init` succeeded at 00:01:34.826951 after 295.67 seconds
+[0m00:01:34.827744 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10a130640>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b183c40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10b12bb80>]}
+[0m00:01:34.828319 [debug] [MainThread]: Flushing usage events
+[0m00:01:35.771593 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:01:45.878169 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc29430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ccbe2b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ccbebe0>]}
+
+
+============================== 00:01:45.880196 | 1f0f1db1-38db-45b8-9d32-fc7eaa1155fe ==============================
+[0m00:01:45.880196 [info ] [MainThread]: Running with dbt=1.10.19
+[0m00:01:45.880435 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'profiles_dir': '/Users/vallurabhignan/.dbt', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'use_colors': 'True', 'partial_parse': 'True', 'no_print': 'None', 'log_path': 'logs', 'target_path': 'None', 'empty': 'None', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'introspect': 'True', 'printer_width': '80', 'warn_error': 'None', 'version_check': 'True', 'log_format': 'default', 'fail_fast': 'False', 'log_cache_events': 'False', 'indirect_selection': 'eager'}
+[0m00:01:45.887500 [info ] [MainThread]: dbt version: 1.10.19
+[0m00:01:45.887656 [info ] [MainThread]: python version: 3.9.6
+[0m00:01:45.887800 [info ] [MainThread]: python path: /Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/.venv/bin/python
+[0m00:01:45.887927 [info ] [MainThread]: os info: macOS-26.2-arm64-arm-64bit
+[0m00:01:45.890860 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:01:45.891471 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:01:45.892428 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:01:45.893381 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:01:46.229651 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m00:01:46.229882 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m00:01:46.230019 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m00:01:46.552719 [info ] [MainThread]: Using profiles dir at /Users/vallurabhignan/.dbt
+[0m00:01:46.552976 [info ] [MainThread]: Using profiles.yml file at /Users/vallurabhignan/.dbt/profiles.yml
+[0m00:01:46.553114 [info ] [MainThread]: Using dbt_project.yml file at /Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/dbt_project.yml
+[0m00:01:46.553247 [info ] [MainThread]: Configuration:
+[0m00:01:46.553364 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m00:01:46.553492 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:01:46.553601 [info ] [MainThread]: Required dependencies:
+[0m00:01:46.553742 [debug] [MainThread]: Executing "git --help"
+[0m00:01:46.567020 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:01:46.567437 [debug] [MainThread]: STDERR: "b''"
+[0m00:01:46.567615 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:01:46.567765 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m00:01:46.567935 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:01:46.568069 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "data_pipeline", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+Runtime Error
+  Credentials in profile "jaffle_shop", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+Runtime Error
+  Credentials in profile "jaffle_shop_1", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+Runtime Error
+  Credentials in profile "jaffle_shop_2", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+
+[0m00:01:46.568199 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/dbt_project.yml> not found
+
+[0m00:01:46.570147 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.7234682, "process_in_blocks": "0", "process_kernel_time": 0.151148, "process_mem_max_rss": "203882496", "process_out_blocks": "0", "process_user_time": 1.046182}
+[0m00:01:46.570408 [debug] [MainThread]: Command `dbt debug` failed at 00:01:46.570359 after 0.72 seconds
+[0m00:01:46.570661 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10bc29430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10cc9a460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1143b9d30>]}
+[0m00:01:46.570975 [debug] [MainThread]: Flushing usage events
+[0m00:01:47.475229 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:13:02.058221 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c5a1400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d635370>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d635f40>]}
+
+
+============================== 00:13:02.060680 | b4eba8d6-f488-4c0b-b82d-abdb5fb5c6bf ==============================
+[0m00:13:02.060680 [info ] [MainThread]: Running with dbt=1.10.19
+[0m00:13:02.060941 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'use_colors': 'True', 'log_path': 'logs', 'target_path': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'static_parser': 'True', 'write_json': 'True', 'debug': 'False', 'invocation_command': 'dbt debug', 'introspect': 'True', 'no_print': 'None', 'quiet': 'False', 'partial_parse': 'True', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'cache_selected_only': 'False', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'log_cache_events': 'False', 'log_format': 'default', 'profiles_dir': '/Users/vallurabhignan/.dbt', 'warn_error': 'None'}
+[0m00:13:02.068581 [info ] [MainThread]: dbt version: 1.10.19
+[0m00:13:02.068804 [info ] [MainThread]: python version: 3.9.6
+[0m00:13:02.068934 [info ] [MainThread]: python path: /Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/.venv/bin/python
+[0m00:13:02.069055 [info ] [MainThread]: os info: macOS-26.2-arm64-arm-64bit
+[0m00:13:02.071910 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:13:02.072384 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:13:02.073156 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:13:02.073910 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:13:02.438426 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m00:13:02.438694 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m00:13:02.438848 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m00:13:02.899970 [info ] [MainThread]: Using profiles dir at /Users/vallurabhignan/.dbt
+[0m00:13:02.900208 [info ] [MainThread]: Using profiles.yml file at /Users/vallurabhignan/.dbt/profiles.yml
+[0m00:13:02.900335 [info ] [MainThread]: Using dbt_project.yml file at /Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/dbt_project.yml
+[0m00:13:02.900460 [info ] [MainThread]: Configuration:
+[0m00:13:02.900577 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m00:13:02.900687 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:13:02.900797 [info ] [MainThread]: Required dependencies:
+[0m00:13:02.900944 [debug] [MainThread]: Executing "git --help"
+[0m00:13:02.915998 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:13:02.916398 [debug] [MainThread]: STDERR: "b''"
+[0m00:13:02.916549 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:13:02.916688 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m00:13:02.916853 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:13:02.916981 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "data_pipeline", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+Runtime Error
+  Credentials in profile "jaffle_shop", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+Runtime Error
+  Credentials in profile "jaffle_shop_1", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+Runtime Error
+  Credentials in profile "jaffle_shop_2", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+
+[0m00:13:02.917115 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/dbt_project.yml> not found
+
+[0m00:13:02.918914 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.8966327, "process_in_blocks": "0", "process_kernel_time": 0.165758, "process_mem_max_rss": "203538432", "process_out_blocks": "0", "process_user_time": 1.055323}
+[0m00:13:02.919128 [debug] [MainThread]: Command `dbt debug` failed at 00:13:02.919081 after 0.90 seconds
+[0m00:13:02.919345 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10c5a1400>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10d612430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10f652c70>]}
+[0m00:13:02.919551 [debug] [MainThread]: Flushing usage events
+[0m00:13:03.872880 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m00:13:49.517229 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1086013d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109695280>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x109695b50>]}
+
+
+============================== 00:13:49.518975 | 042cc348-5768-47ad-b9d5-712021d0ebde ==============================
+[0m00:13:49.518975 [info ] [MainThread]: Running with dbt=1.10.19
+[0m00:13:49.519256 [debug] [MainThread]: running dbt with arguments {'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'warn_error': 'None', 'empty': 'None', 'use_colors': 'True', 'static_parser': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'log_format': 'default', 'log_cache_events': 'False', 'write_json': 'True', 'printer_width': '80', 'target_path': 'None', 'no_print': 'None', 'use_experimental_parser': 'False', 'log_path': 'logs', 'cache_selected_only': 'False', 'profiles_dir': '/Users/vallurabhignan/.dbt', 'fail_fast': 'False', 'introspect': 'True', 'debug': 'False', 'invocation_command': 'dbt debug', 'quiet': 'False', 'send_anonymous_usage_stats': 'True'}
+[0m00:13:49.523208 [info ] [MainThread]: dbt version: 1.10.19
+[0m00:13:49.523359 [info ] [MainThread]: python version: 3.9.6
+[0m00:13:49.523480 [info ] [MainThread]: python path: /Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/.venv/bin/python
+[0m00:13:49.523596 [info ] [MainThread]: os info: macOS-26.2-arm64-arm-64bit
+[0m00:13:49.526016 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:13:49.526566 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:13:49.527567 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:13:49.528608 [info ] [MainThread]: Error importing adapter: No module named 'dbt.adapters.snowflake'
+[0m00:13:49.826726 [debug] [MainThread]: Spark adapter: Setting pyhive.hive logging to ERROR
+[0m00:13:49.826993 [debug] [MainThread]: Spark adapter: Setting thrift.transport logging to ERROR
+[0m00:13:49.827146 [debug] [MainThread]: Spark adapter: Setting thrift.protocol logging to ERROR
+[0m00:13:50.087969 [info ] [MainThread]: Using profiles dir at /Users/vallurabhignan/.dbt
+[0m00:13:50.088218 [info ] [MainThread]: Using profiles.yml file at /Users/vallurabhignan/.dbt/profiles.yml
+[0m00:13:50.088350 [info ] [MainThread]: Using dbt_project.yml file at /Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/dbt_project.yml
+[0m00:13:50.088491 [info ] [MainThread]: Configuration:
+[0m00:13:50.088610 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m00:13:50.088728 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m00:13:50.088845 [info ] [MainThread]: Required dependencies:
+[0m00:13:50.089001 [debug] [MainThread]: Executing "git --help"
+[0m00:13:50.097786 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m00:13:50.098357 [debug] [MainThread]: STDERR: "b''"
+[0m00:13:50.098600 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m00:13:50.098782 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m00:13:50.099002 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m00:13:50.099141 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "data_pipeline", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+Runtime Error
+  Credentials in profile "jaffle_shop", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+Runtime Error
+  Credentials in profile "jaffle_shop_1", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+Runtime Error
+  Credentials in profile "jaffle_shop_2", target "dev" invalid: Runtime Error
+    Could not find adapter type snowflake!
+
+
+[0m00:13:50.099299 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/vallurabhignan/PycharmProjects/Medallion-Spark-Azure-DBT-1/dbt_project.yml> not found
+
+[0m00:13:50.101216 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.61453766, "process_in_blocks": "0", "process_kernel_time": 0.116662, "process_mem_max_rss": "203866112", "process_out_blocks": "0", "process_user_time": 1.041974}
+[0m00:13:50.101443 [debug] [MainThread]: Command `dbt debug` failed at 00:13:50.101395 after 0.61 seconds
+[0m00:13:50.101650 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1086013d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10ac43ca0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10972b6a0>]}
+[0m00:13:50.101855 [debug] [MainThread]: Flushing usage events
+[0m00:13:50.961329 [debug] [MainThread]: An error was encountered while trying to flush usage events
